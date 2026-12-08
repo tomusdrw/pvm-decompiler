@@ -2168,11 +2168,7 @@ fn block_may_emit_output(
             return true;
         }
 
-        if lifted.epilogue_blocks.contains_key(&block_pc) {
-            return true;
-        }
-
-        false
+        lifted.epilogue_blocks.contains_key(&block_pc)
     } else {
         end > 0
     }
