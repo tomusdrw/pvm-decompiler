@@ -547,10 +547,7 @@ fn func_11(r1: u64, r7: u64) {
 }
 
 fn func_12(r1: u64, r7: u64) {
-    let var_114
     let var_18
-    let var_65
-    let var_77
     // @3c02
     u64[r1 + 168] = r7
     u64[r1 + 200] = (u32[u64[r1 + 72] + 0x33000] & -2) + u64[r1 + 48]
@@ -569,38 +566,11 @@ fn func_12(r1: u64, r7: u64) {
             // @3d9e
             let ptr_2 = u64[r1 + 376]
             u64[r1 + 464] = ptr_2 + 1
-            goto block_3dd9;
+
+            break
         } else {
             // @3d81
             goto block_3dbb;
-        }
-        }
-
-        if (var_65 == 55296) {
-            // @3e7f
-            let var_69 = u64[r1 + 400]
-            u64[r1 + 600] = var_69
-            u64[r1 + 608] = var_69 <u 0xDC00
-
-            if (var_77 != 0) {
-                // @3ec0
-                goto block_3f47;
-            } else {
-                // @3eb3
-                u64[r1 + 640] = u64[r1 + 600]
-                goto block_3ec5;
-            }
-        }
-
-        // @3f47
-        u64[r1 + 768] = u16[u64[r1 + 368] + 0x33002]
-
-        if (var_114 == 56320) {
-            break
-        } else {
-            // @3f6b
-            u64[r1 + 640] = u64[r1 + 600]
-            goto block_3ec5;
         }
     }
 
