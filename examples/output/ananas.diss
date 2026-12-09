@@ -10,22 +10,90 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     let ptr_0_528
     let ptr_1088: ptr
     let ptr_12: ptr
+    let ptr_12_112
+    let ptr_12_144
+    let ptr_12_168
+    let ptr_12_264
     let ptr_12_40
+    let ptr_12_48
+    let ptr_12_56
     let ptr_12_904
     let ptr_13: ptr
+    let ptr_150: ptr
+    let ptr_150_48
+    let ptr_150_576
+    let ptr_157: ptr
+    let ptr_17: ptr
+    let ptr_17_1208
+    let ptr_17_1216
+    let ptr_17_1288
+    let ptr_17_1440
+    let ptr_17_1496
+    let ptr_17_288
+    let ptr_17_328
+    let ptr_17_40
+    let ptr_17_552
+    let ptr_17_56
+    let ptr_17_576
+    let ptr_17_584
+    let ptr_17_752
+    let ptr_17_80
+    let ptr_181: ptr
+    let ptr_181_40
     let ptr_23: ptr
     let ptr_24: ptr
+    let ptr_247: ptr
     let ptr_25: ptr
+    let ptr_254: ptr
+    let ptr_292: ptr
+    let ptr_292_40
+    let ptr_292_48
+    let ptr_292_64
+    let ptr_346: ptr
+    let ptr_40: ptr
+    let ptr_40_384
+    let ptr_40_720
+    let ptr_487_112
+    let ptr_487_160
+    let ptr_487_184
+    let ptr_487_40
+    let ptr_502: ptr
+    let ptr_503: ptr
+    let ptr_504: ptr
+    let ptr_601: ptr
+    let ptr_602: ptr
+    let ptr_603: ptr
+    let ptr_604: ptr
+    let ptr_605: ptr
+    let ptr_605_40
+    let ptr_605_680
+    let ptr_605_80
+    let var_13441: u64
     let var_167: u64
     let var_168: u32
     let var_189: u64
     let var_190: u32
+    let var_3068: u64
+    let var_4884: u64
+    let var_5387: u64
+    let var_736: u64
+    let var_737: u32
+    let var_758: u64
+    let var_759: u32
     let var_883: u64
     let var_884: u64
     let var_885: u64
+    let var_9249: u64
+    let var_9251: u64
 
+    let ptr_12_584
+    let ptr_153
+    let ptr_157_80
+    let ptr_609
     let ptr_992
     let var_210
+    let var_2707
+    let var_9135
     // @0000
 
     if (r1 - 16 - 256 >=u 0xFEFD0000) {
@@ -53,19 +121,21 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     // @39b1
     ptr_12 = ptr_13 - 192
     ptr_12_40 = var_883
+    ptr_12_48 = var_884
+    ptr_12_56 = var_885
     func_13(ptr_12, r7)
 
+    block_34ec:
     // @34ec
     if (ptr_12 - 640 >=u 0xFEFD0000) goto block_3501;
 
-    // @4bee
-    ptr_12_40 = r7
-    RESULT_LEN = r7
-    r9 = 2032
-    r10 = 8
-    r11 = 0
-    r0 = 20
-    goto block_399c;
+    // @4564
+    ptr_24 = var_13441 + 0x60000
+    ptr_25 = ptr_12->field_552 + 0x60000
+
+    if (ptr_12_584 == 0) {
+        // @4598
+        goto block_459d;
     } else {
         // @4585
         let ptr_24_0 = ptr_25->field_0
@@ -73,7 +143,7 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
         r3 = ptr_25 + 1
     }
 
-    while (ptr_12->field_584 - 1 != 0) {
+    while (ptr_12_584 - 1 != 0) {
         // @4585
         ptr_24_0 = ptr_25->field_0
         r2 = ptr_24 + 1
@@ -81,9 +151,547 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     }
 
     // @4598
+    goto block_459d;
+    }
 
+    // @3d0c
+    // @3d11
+
+    // @3d16
+    func_16(r1, r7)
+
+    block_3aa2:
+    while (ptr_12 - 256 <u 0xFEFD0000) {
+        // @27927
+        let var_7515 = 32 >>u (32 << (255 & var_13441))
+        ptr_12_144 = var_7515
+        ptr_12_168 = u8[u32[4 + ptr_12->field_80 + 0x60000] + 0x60000]
+        let ptr_12_176 = var_7515
+
+        break
+    }
+    }
+    // @29e52
+    ptr_605 = ptr_12 - 904
+    ptr_605_40 = var_9249
+    let var_8960 = 32 >>u (32 << (12 >>u var_9251))
+    ptr_605_80 = var_8960
+    if (!(var_8960 >u 16 <u 0)) {
+        // @29ecc
+        // @29ee9
+        r0 = 954
+        goto block_25f33;
+    }
+    // @29f1e
+
+    // @29f23
+
+    for (let ptr_609 = var_9135; ptr_605->field_648 >=u 0; ptr_609 = 32 >>u (32 << (0xFFFFFFFE & ptr_605_680))) {
+        // @2a2b4
+        let var_9160 = u32[8 + ptr_605->field_648 + 0x60000]
+        ptr_605_680 = var_9160
+        let var_9167 = 32
+        if (var_9167 >>u (var_9167 << (1 & var_9160)) <u 0) goto block_2a332;
+
+        // @2a332
+        goto block_2a371;
+    }
+    // @2a323
+
+    // @2a328
+
+    // @2a2af
+
+    // @2a237
+    if (!(ptr_605->field_600) <u 0) goto block_2a470;
+
+    // @2a27f
+
+    // @2a3d1
+    r0 = 958
+
+    // @1a07a
+    if (!(ptr_346 - 560 >=u 0xFEFD0000)) {
+        // @1a08e
+        return
+    }
+    // @1a08f
+    ptr_292 = ptr_346 - 560
+    ptr_292_40 = var_5387
+    let var_4282 = u32[var_5387 + 0x60000]
+    ptr_292_48 = var_4282
+    ptr_292_64 = u32[12 + var_4282 + 0x60000]
+    if (u32[12 + var_4282 + 0x60000] <s 0 <u 0) goto block_1a167;
+
+    // @1a101
+
+    if (ptr_292_64 >=s 0 <u 0) {
+        // @1a224
+        goto block_1a229;
+    } else {
+        // @1a162
+    }
+    // @1a222
+    return
+    block_1a229:
+    // @1a229
+    let var_4362 = 32 >>u (32 << 1 - ptr_292_64)
+    u32[12 + ptr_292_48 + 0x60000] = var_4362
+
+    // @1a106
+    r7 = ptr_247->field_112
+    return
+    block_1a167:
+    // @1a167
+
+    // @1a16c
+    let var_4330 = 32 >>u (32 << (12 << u32[8 + ptr_292_40 + 0x60000]))
+    if (!(!(u32[4 + ptr_292_40 + 0x60000] ^ var_4330) <u 0)) {
+        // @1a21d
+        // @1a2f4
+        return
+    }
+    }
+    // @1a369
+
+    // @1a36e
+    u32[8 + ptr_254->field_40 + 0x60000] = 32 >>u (32 << 1 + u32[8 + ptr_254->field_40 + 0x60000])
+    r9 = 8
+    r10 = 12
+    r0 = 824
+    goto block_3aa2;
+    block_2a470:
+    // @2a470
+
+    // @2a475
+    func_193(r1, r7)
+
+    // @c05f
+    if (ptr_157 - 736 >=u 0xFEFD0000) goto block_c074;
+
+    // @2a565
+    ptr_157->field_144 = var_13441
+    let var_9259 = 32
+    let var_9268 = 32
+    if (!(var_9268 >>u (var_9268 << (var_9259 >>u (var_9259 << (4095 & ptr_157_80))) - 0x1000) <u u32[8 + ptr_157->field_72 + 0x60000] <u 0)) {
+        // @2a628
+        // @2a637
+        goto block_2a65b;
+    }
+    // @2a656
+
+    block_2a65b:
+    // @2a65b
+    r0 = 968
+
+    // @cd08
+    if (!(ptr_157 - 352 >=u 0xFEFD0000)) {
+        // @cd1c
+        return
+    }
+    while (ptr_181 - 264 <u 0xFEFD0000) {
+        // @31406
+        r9 = 0
+        r0 = 1164
+    }
+
+    // @2c8f8
+    ptr_181_40 = var_13441
+    if (!(!(var_13441) <u 0)) {
+        // @2c939
+        // @2c955
+        r9 = 0
+        r10 = 0
+        r0 = 1058
+        goto block_3aa2;
+    }
+    // @2c971
+
+    // @2c976
+    u32[ptr_181->field_104 + 0x60000] = 0
+    u32[4 + ptr_181->field_104 + 0x60000] = 0
+    u32[8 + ptr_181->field_104 + 0x60000] = 0
+    u32[12 + ptr_181->field_104 + 0x60000] = 0
+
+    // @2c93e
+    r7 = ptr_181->field_88
+    return
+    block_c074:
+    // @c074
+    ptr_150 = ptr_157 - 736
+    ptr_150_48 = var_3068
+
+    for (let ptr_153 = var_2707; ptr_150->field_544 >=u 0; ptr_153 = 32 >>u (32 << (0xFFFFFFFE & ptr_150_576))) {
+        // @c416
+        let var_2739 = u32[8 + ptr_150->field_544 + 0x60000]
+        ptr_150_576 = var_2739
+        let var_2746 = 32
+
+        if (var_2746 >>u (var_2746 << (1 & var_2739)) <u 0) {
+            // @c494
+            goto block_c4d3;
+        } else {
+            // @c480
+            goto block_c48f;
+        }
+        }
+    }
+
+    // @c4f9
+    // @c485
+
+    // @c48a
+
+    // @c411
+
+    if (!(ptr_150->field_496) <u 0) {
+        // @c535
+        goto block_c53a;
+    } else {
+        // @c3e1
+    }
+    // @c533
+    return
+    block_c53a:
+    // @c53a
+
+    // @c381
+    r7 = ptr_150->field_488
+    return
+    block_25f33:
+    // @25f33
+    if (!(ptr_504 - 584 >=u 0xFEFD0000)) {
+        // @25f47
+        return
+    }
+    }
+    // @26150
+
+    // @261f8
+    goto block_2609c;
+    }
+    // @2624f
+
+    // @262fb
+
+    block_2609c:
+    // @2609c
+    func_174(r1, r7, r12)
+
+    // @2737c
+
+    // @27381
+
+    // @27256
+    return
+    }
+    // @26389
+
+    // @2638e
+    ptr_487_112 = 32 >>u (32 << ptr_487_40)
+    let var_6796 = 32 >>u (32 << (1 << (32 >>u (32 << (31 >>u ptr_487_40)))))
+    ptr_487_160 = var_6796
+    ptr_487_184 = ptr_487_40
+    if (!(var_6796 >=u 0)) {
+        // @2642c
+        ptr_487_184 = ptr_487_112
+    }
+    // @26434
+    if (ptr_487_184 >u 0x186A0 <u 0) goto block_264cc;
+
+    // @2647c
+
+    // @26481
+    if (!(ptr_487_184 >u 100 <u 0)) {
+        // @264c7
+        // @2660d
+        goto block_26708;
+    }
+    // @2665e
+
+    block_26708:
+    // @26708
+    goto block_2651a;
+    block_264cc:
+    // @264cc
+    if (!(ptr_487_184 >u 0x989680 <u 0)) {
+        // @26515
+        // @2670d
+        goto block_2680e;
+    }
+    // @26760
+
+    block_2680e:
+    // @2680e
+
+    block_2651a:
+    // @2651a
+    r10 = 2
+    r0 = 878
+    goto block_3aa2;
+    }
+        }
+        }
+
+        if (ptr_40->field_288 <u 0) {
+            // @2702e
+            goto block_27033;
+        } else {
+            // @26f3b
+            goto block_26f40;
+        }
+        }
+
+        // @27033
+    }
+
+    // @26dab
+
+    // @26db0
+
+    // @26c84
+    let var_7176 = u32[32 >>u (32 << (32 >>u (32 << (2 << ptr_40->field_72))) + ptr_40->field_40) + 0x60000]
+    ptr_40_720 = var_7176
+
+    if (var_7176 <u 0) {
+        // @27166
+        goto block_2716b;
+    } else {
+        // @26d12
+    }
+    // @27061
+    let var_7385 = 32 >>u (32 << (0xFFFFFFFE & u32[16 + (32 >>u (32 << 20 - ptr_40_720)) + 0x60000]))
+    ptr_502 = (32 >>u (32 << (32 >>u (32 << (1 << ptr_40->field_608))) + ptr_40_384)) + 0x60000
+    ptr_503 = ptr_40_720 + 0x60000
+
+    if (var_7385 == 0) {
+        // @27161
+        goto block_2716b;
+    } else {
+        // @2714e
+        let ptr_502_0 = ptr_503->field_0
+        r2 = ptr_502 + 1
+        r3 = ptr_503 + 1
+    }
+
+    while (var_7385 - 1 != 0) {
+        // @2714e
+        ptr_502_0 = ptr_503->field_0
+        r2 = ptr_502 + 1
+        r3 = ptr_503 + 1
+    }
+
+    // @27161
+    // @27166
+
+    block_2716b:
+    // @2716b
+
+    // @268be
+    r7 = ptr_40->field_120
+    return
+    }
+    }
+    // @3f53
+    let ptr_17_320 = 32 >>u (32 << (ptr_17_56 << ptr_17_288))
+    ptr_17_328 = ptr_17_40->field_393216
+    if (ptr_17_64 <u 0) goto block_40aa;
+
+    // @3fb7
+
+    // @3fbc
+    let var_371 = 32 >>u (32 << (1 << ptr_17_80))
+    let ptr_17_416 = var_371
+    if (!(var_371 <=u 0x3FFFFFFC >=u 0)) {
+        // @4038
+        ptr_17_416 = 0x3FFFFFFC
+    }
+    // @4043
+    if (ptr_17_416 <u ptr_17_320 >=u 0) goto block_40a5;
+
+    block_40a5:
+    // @40a5
+    goto block_40af;
+    block_40aa:
+    // @40aa
+
+    block_40af:
+    // @40af
+    if (!(ptr_17->field_480 <u 0x3FFFFFEC <u 0)) {
+        // @40f8
+        // @40fd
+        return
+    }
+    // @40ff
+
+    // @4104
+    let var_422 = 32 >>u (32 << 16 - ptr_17_328)
+    ptr_17_552 = var_422
+    let var_431 = 32 >>u (32 << 4 - var_422)
+    ptr_17_576 = var_431
+    let var_432 = u32[var_431 + 0x60000]
+    ptr_17_584 = var_432
+    let ptr_17_656 = !(32 >>u (32 << var_432 + var_422) ^ RESULT_PTR)
+    let var_461 = 32 >>u (32 << 16 + ptr_17->field_480)
+    let ptr_17_680 = var_461
+    ptr_17_752 = 32 >>u (32 << 4 - (32 >>u (32 << (0xFFFFFFF0 & 32 >>u (32 << 19 + var_461)))))
+    if (var_461 <u var_432 <u 0) goto block_42fc;
+
+    // @42cc
+
+    // @42d1
+    if (ptr_17_656 <u 0) goto block_44c6;
+
+    // @42f7
+
+    if (ptr_17_680 <u 0x3FFFFFFC <u 0) {
+        // @45a4
+        goto block_45a9;
+    } else {
+        // @44c1
+    }
+    // @45a2
+    return
+    block_45a9:
+    // @45a9
+    let var_638 = 32 >>u (32 << ptr_17_752 + ptr_17_552)
+    ptr_17_1208 = var_638
+    let var_639 = u32[52]
+    ptr_17_1216 = var_639
+    let var_666 = 32 >>u (32 << (0xFFFFFFF0 & 32 >>u (32 << 15 + (32 >>u (32 << (16 << var_639))))))
+    ptr_17_1288 = var_666
+
+    if (var_638 <u var_666 <u 0) {
+        // @485b
+        goto block_4860;
+    } else {
+        // @46bb
+    }
+    // @46c0
+    let var_718 = 32 >>u (32 << (16 >>u (32 >>u (32 << (0xFFFF0000 & 32 >>u (32 << 0xFFFF + (32 >>u (32 << ptr_17_1288 - ptr_17_1208))))))))
+    ptr_17_1440 = var_718
+    ptr_17_1496 = var_718
+
+    if (ptr_17_1216 <s var_718 >=u 0) {
+        // @47da
+        var_736 = u32[52]
+        var_737 = ptr_17_1496 + var_736
+
+        if (1024 <u var_737) {
+            // @4809
+            r4 = -1
+        } else {
+            // @47f2
+            u32[52] = var_737
+            let ptr_29 = sbrk(16 << var_736 - var_737)
+            goto block_480d;
+        }
+    } else {
+        // @47d1
+    }
+
+    // @47d1
+    ptr_17_1496 = ptr_17_1216
+
+    // @47da
+    var_736 = u32[52]
+    var_737 = ptr_17_1496 + var_736
+
+    if (1024 <u var_737) {
+        // @4809
+        r4 = -1
+    } else {
+        // @47f2
+        u32[52] = var_737
+        ptr_29 = sbrk(16 << var_736 - var_737)
+        goto block_480d;
+    }
+
+    // @47f2
+    u32[52] = var_737
+    ptr_29 = sbrk(16 << var_736 - var_737)
+    // @4809
+    r4 = -1
+
+    block_480d:
+    if (var_736 >s 0 <u 0) {
+        // @48fe
+        goto block_4903;
+    } else {
+        // @4856
+    }
+    // @487d
+    var_758 = u32[52]
+    var_759 = ptr_17_1440 + var_758
+
+    if (1024 <u var_759) {
+        // @48ac
+        r4 = -1
+    } else {
+        // @4895
+        u32[52] = var_759
+        let ptr_34 = sbrk(16 << var_758 - var_759)
+        goto block_48b0;
+    }
+
+    // @4895
+    u32[52] = var_759
+    ptr_34 = sbrk(16 << var_758 - var_759)
+    // @48ac
+    r4 = -1
+
+    block_48b0:
+    if (var_758 >s 0 <u 0) {
+        // @4909
+        goto block_490e;
+    } else {
+        // @48f9
+    }
+    // @4908
+    return
+    block_490e:
+    // @490e
+    // @48fe
+
+    block_4903:
+    // @4903
+    // @485b
+
+    block_4860:
+    // @4860
+    RESULT_PTR = ptr_17_1208
+    ptr_17_576->field_393216 = ptr_17_752
+
+    block_459d:
     // @459d
+    goto block_4327;
+    block_44c6:
+    // @44c6
+    let var_602 = 32 >>u (32 << (1 << ptr_17_584))
+    let ptr_17_1144 = var_602
+    if (!(ptr_17_752 <u var_602 >=u 0)) {
+        // @4548
+        ptr_17_1144 = ptr_17_752
+    }
+    // @4551
+    r0 = 14
+    goto block_34ec;
+    block_42fc:
+    if (ptr_17_656 <u 0) {
+        // @4964
+        goto block_4969;
+    } else {
+        // @4322
+    }
+    // @4913
+    RESULT_PTR = 32 >>u (32 << ptr_17_752 + ptr_17_552)
+    ptr_17_576->field_393216 = ptr_17_752
+    // @4964
 
+    block_4969:
+    // @4969
+
+    block_4327:
     // @4327
     u32[16 + (32 >>u (32 << 4 - ptr_12->field_840)) + 0x60000] = ptr_12->field_480
     let var_538 = 32 >>u (32 << 16 + ptr_12->field_840)
@@ -122,10 +730,60 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     block_499e:
     // @499e
     u32[8 + ptr_12_40 + 0x60000] = ptr_12->field_480
+    // @3eeb
 
     // @3ef0
 
     // @3e57
+    return
+    // @1a440
+    u64[ptr_12 - 80] = var_4884
+    if (!(var_4884 <u 0x3FFFFFFC <u 0)) {
+        // @1a493
+        // @1a4ae
+        return
+    }
+        }
+    } else {
+        // @29dc4
+        let ptr_601_0 = ptr_602->field_0
+        r2 = ptr_601 + 1
+        r3 = ptr_602 + 1
+    }
+
+    while (ptr_12_112 - 1 != 0) {
+        // @29dc4
+        ptr_601_0 = ptr_602->field_0
+        r2 = ptr_601 + 1
+        r3 = ptr_602 + 1
+    }
+
+    // @29dd7
+    ptr_603 = (32 >>u (32 << ptr_12_264 + ptr_12_112)) + 0x60000
+    ptr_604 = ptr_12_48 + 0x60000
+
+    if (ptr_12_176 == 0) {
+        // @29e38
+        goto block_29d6d;
+    } else {
+        // @29e25
+        ptr_603_0 = ptr_604->field_0
+        r2 = ptr_603 + 1
+        r3 = ptr_604 + 1
+    }
+
+    while (ptr_12_176 - 1 != 0) {
+        // @29e25
+        ptr_603_0 = ptr_604->field_0
+        r2 = ptr_603 + 1
+        r3 = ptr_604 + 1
+    }
+
+    // @29e38
+
+    block_29d6d:
+    // @29d6d
+    r7 = ptr_12->field_256
     return
     block_3501:
     // @3501
