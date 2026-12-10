@@ -10,18 +10,18 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     let ptr_0_528
     let ptr_1088: ptr
     let ptr_12: ptr
+    let ptr_12_104
     let ptr_12_112
-    let ptr_12_144
-    let ptr_12_168
     let ptr_12_264
+    let ptr_12_384
     let ptr_12_40
     let ptr_12_48
     let ptr_12_56
+    let ptr_12_720
     let ptr_12_904
+    let ptr_12_936
     let ptr_13: ptr
     let ptr_150: ptr
-    let ptr_150_48
-    let ptr_150_576
     let ptr_157: ptr
     let ptr_17: ptr
     let ptr_17_1208
@@ -32,6 +32,7 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     let ptr_17_288
     let ptr_17_328
     let ptr_17_40
+    let ptr_17_48
     let ptr_17_552
     let ptr_17_56
     let ptr_17_576
@@ -41,8 +42,8 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     let ptr_181: ptr
     let ptr_181_40
     let ptr_23: ptr
+    let ptr_233: ptr
     let ptr_24: ptr
-    let ptr_247: ptr
     let ptr_25: ptr
     let ptr_254: ptr
     let ptr_292: ptr
@@ -51,8 +52,6 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     let ptr_292_64
     let ptr_346: ptr
     let ptr_40: ptr
-    let ptr_40_384
-    let ptr_40_720
     let ptr_487_112
     let ptr_487_160
     let ptr_487_184
@@ -60,39 +59,32 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     let ptr_502: ptr
     let ptr_503: ptr
     let ptr_504: ptr
+    let ptr_504_48
     let ptr_601: ptr
     let ptr_602: ptr
     let ptr_603: ptr
     let ptr_604: ptr
     let ptr_605: ptr
-    let ptr_605_40
     let ptr_605_680
-    let ptr_605_80
     let var_13441: u64
     let var_167: u64
     let var_168: u32
     let var_189: u64
     let var_190: u32
-    let var_3068: u64
     let var_4884: u64
     let var_5387: u64
     let var_736: u64
     let var_737: u32
+    let var_7496: u64
     let var_758: u64
     let var_759: u32
     let var_883: u64
     let var_884: u64
     let var_885: u64
-    let var_9249: u64
-    let var_9251: u64
 
-    let ptr_12_584
-    let ptr_153
-    let ptr_157_80
     let ptr_609
     let ptr_992
     let var_210
-    let var_2707
     let var_9135
     // @0000
 
@@ -129,29 +121,18 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     // @34ec
     if (ptr_12 - 640 >=u 0xFEFD0000) goto block_3501;
 
-    // @4564
-    ptr_24 = var_13441 + 0x60000
-    ptr_25 = ptr_12->field_552 + 0x60000
+    // @4b84
+    let var_878 = 12 + ptr_12_40
+    ptr_12->field_288 = var_878
+    u32[var_878 + 0x60000] = ptr_12->field_272
 
-    if (ptr_12_584 == 0) {
-        // @4598
-        goto block_459d;
-    } else {
-        // @4585
-        let ptr_24_0 = ptr_25->field_0
-        r2 = ptr_24 + 1
-        r3 = ptr_25 + 1
-    }
+    // @4ab2
+    let var_840 = u32[4 + ptr_12_40 + 0x60000]
+    let ptr_12_176 = var_840
+    u32[32 >>u (32 << (32 >>u (32 << (2 << ptr_12_48))) + var_840) + 0x60000] = ptr_12_56
 
-    while (ptr_12_584 - 1 != 0) {
-        // @4585
-        ptr_24_0 = ptr_25->field_0
-        r2 = ptr_24 + 1
-        r3 = ptr_25 + 1
-    }
-
-    // @4598
-    goto block_459d;
+    // @4a50
+    return
     }
 
     // @3d0c
@@ -162,25 +143,179 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
 
     block_3aa2:
     while (ptr_12 - 256 <u 0xFEFD0000) {
-        // @27927
-        let var_7515 = 32 >>u (32 << (255 & var_13441))
-        ptr_12_144 = var_7515
-        ptr_12_168 = u8[u32[4 + ptr_12->field_80 + 0x60000] + 0x60000]
-        let ptr_12_176 = var_7515
+        // @bcb1
+        ptr_12_40 = var_13441
+        ptr_12_48 = var_13441
+        let cond_56 = !(var_13441)
+        ptr_12_56 = cond_56
+        ptr_12->field_64 = cond_56
+        ptr_12->field_72 = cond_56
+        let cond_57 = cond_56 <u 0
+        ptr_12->field_80 = cond_57
 
         break
     }
+
+    // @285c7
+    ptr_12->field_80 = var_13441
+    r10 = 1
+    r0 = 924
+    goto block_27170;
+        } else {
+            // @26da6
+            goto block_26db5;
+        }
+        }
+
+        if (ptr_12->field_288 <u 0) {
+            // @2702e
+            goto block_27033;
+        } else {
+            // @26f3b
+            goto block_26f40;
+        }
+        }
+
+        // @27033
     }
-    // @29e52
-    ptr_605 = ptr_12 - 904
-    ptr_605_40 = var_9249
-    let var_8960 = 32 >>u (32 << (12 >>u var_9251))
-    ptr_605_80 = var_8960
-    if (!(var_8960 >u 16 <u 0)) {
-        // @29ecc
-        // @29ee9
-        r0 = 954
-        goto block_25f33;
+
+    // @26dab
+
+    // @26db0
+
+    // @26c84
+    let var_7171 = (32 >>u (32 << (2 << ptr_12->field_72))) + ptr_12_40
+    ptr_12->field_704 = var_7171
+    let var_7176 = u32[32 >>u (32 << var_7171) + 0x60000]
+    ptr_12_720 = var_7176
+
+    if (var_7176 <u 0) {
+        // @27166
+        goto block_2716b;
+    } else {
+        // @26d12
+    }
+    // @27061
+    let var_7385 = 32 >>u (32 << (0xFFFFFFFE & u32[16 + (32 >>u (32 << 20 - ptr_12_720)) + 0x60000]))
+    ptr_502 = (32 >>u (32 << (32 >>u (32 << (1 << ptr_12->field_608))) + ptr_12_384)) + 0x60000
+    ptr_503 = ptr_12_720 + 0x60000
+
+    if (var_7385 == 0) {
+        // @27161
+        goto block_2716b;
+    } else {
+        // @2714e
+        let ptr_502_0 = ptr_503->field_0
+        r2 = ptr_502 + 1
+        r3 = ptr_503 + 1
+    }
+
+    while (var_7385 - 1 != 0) {
+        // @2714e
+        ptr_502_0 = ptr_503->field_0
+        r2 = ptr_502 + 1
+        r3 = ptr_503 + 1
+    }
+
+    // @27161
+    // @27166
+
+    block_2716b:
+    // @2716b
+
+    // @268be
+    return
+        } else {
+            // @29e25
+            let ptr_603_0 = ptr_604->field_0
+            r2 = ptr_603 + 1
+            r3 = ptr_604 + 1
+        }
+    } else {
+        // @29dc4
+        let ptr_601_0 = ptr_602->field_0
+        r2 = ptr_601 + 1
+        r3 = ptr_602 + 1
+    }
+
+    while (ptr_12_112 - 1 != 0) {
+        // @29dc4
+        ptr_601_0 = ptr_602->field_0
+        r2 = ptr_601 + 1
+        r3 = ptr_602 + 1
+    }
+
+    // @29dd7
+    ptr_12->field_288 = ptr_12_264
+    ptr_603 = (32 >>u (32 << ptr_12_264 + ptr_12_112)) + 0x60000
+    ptr_604 = ptr_12_48 + 0x60000
+
+    if (ptr_12_176 == 0) {
+        // @29e38
+        goto block_29d6d;
+    } else {
+        // @29e25
+        ptr_603_0 = ptr_604->field_0
+        r2 = ptr_603 + 1
+        r3 = ptr_604 + 1
+    }
+
+    while (ptr_12_176 - 1 != 0) {
+        // @29e25
+        ptr_603_0 = ptr_604->field_0
+        r2 = ptr_603 + 1
+        r3 = ptr_604 + 1
+    }
+
+    // @29e38
+
+    block_29d6d:
+    // @29d6d
+    r7 = ptr_12->field_256
+    return
+    } else {
+        // @4585
+        let ptr_24_0 = ptr_25->field_0
+        r2 = ptr_24 + 1
+        r3 = ptr_25 + 1
+    }
+
+    while (ptr_12->field_584 - 1 != 0) {
+        // @4585
+        ptr_24_0 = ptr_25->field_0
+        r2 = ptr_24 + 1
+        r3 = ptr_25 + 1
+    }
+
+    // @4598
+    goto block_459d;
+    }
+    block_27170:
+    // @27170
+    if (ptr_12 - 328 >=u 0xFEFD0000) goto block_27185;
+
+    // @2abe2
+    ptr_12_176 = 32 >>u (32 << 0x1000 + ptr_12->field_96)
+
+    // @2ab77
+    let var_9401 = ptr_12->field_96
+    ptr_12_104 = var_9401
+    let var_9403 = ptr_12->field_88
+    ptr_12_112 = var_9403
+    ptr_12_120 = var_9403 <u var_9401
+    if (var_9403 <u var_9401 <u 0) goto block_2ac15;
+
+    // @2abc0
+
+    // @2abca
+    r10 = 2
+    r11 = ptr_12->field_96
+    r0 = 976
+
+    // @29e3d
+    if (!(ptr_12 - 904 >=u 0xFEFD0000)) {
+        // @29e51
+        return
     }
     // @29f1e
 
@@ -196,24 +331,6 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
         // @2a332
         goto block_2a371;
     }
-    // @2a323
-
-    // @2a328
-
-    // @2a2af
-
-    // @2a237
-    if (!(ptr_605->field_600) <u 0) goto block_2a470;
-
-    // @2a27f
-
-    // @2a3d1
-    r0 = 958
-
-    // @1a07a
-    if (!(ptr_346 - 560 >=u 0xFEFD0000)) {
-        // @1a08e
-        return
     }
     // @1a08f
     ptr_292 = ptr_346 - 560
@@ -239,7 +356,7 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     u32[12 + ptr_292_48 + 0x60000] = var_4362
 
     // @1a106
-    r7 = ptr_247->field_112
+    r7 = ptr_233->field_112
     return
     block_1a167:
     // @1a167
@@ -260,27 +377,9 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     r10 = 12
     r0 = 824
     goto block_3aa2;
-    block_2a470:
-    // @2a470
-
-    // @2a475
-    func_193(r1, r7)
-
-    // @c05f
-    if (ptr_157 - 736 >=u 0xFEFD0000) goto block_c074;
-
-    // @2a565
-    ptr_157->field_144 = var_13441
-    let var_9259 = 32
-    let var_9268 = 32
-    if (!(var_9268 >>u (var_9268 << (var_9259 >>u (var_9259 << (4095 & ptr_157_80))) - 0x1000) <u u32[8 + ptr_157->field_72 + 0x60000] <u 0)) {
-        // @2a628
-        // @2a637
-        goto block_2a65b;
     }
     // @2a656
 
-    block_2a65b:
     // @2a65b
     r0 = 968
 
@@ -316,20 +415,6 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     // @2c93e
     r7 = ptr_181->field_88
     return
-    block_c074:
-    // @c074
-    ptr_150 = ptr_157 - 736
-    ptr_150_48 = var_3068
-
-    for (let ptr_153 = var_2707; ptr_150->field_544 >=u 0; ptr_153 = 32 >>u (32 << (0xFFFFFFFE & ptr_150_576))) {
-        // @c416
-        let var_2739 = u32[8 + ptr_150->field_544 + 0x60000]
-        ptr_150_576 = var_2739
-        let var_2746 = 32
-
-        if (var_2746 >>u (var_2746 << (1 & var_2739)) <u 0) {
-            // @c494
-            goto block_c4d3;
         } else {
             // @c480
             goto block_c48f;
@@ -358,7 +443,26 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     // @c381
     r7 = ptr_150->field_488
     return
-    block_25f33:
+    block_2ac15:
+    // @2ac15
+
+    // @2ac1a
+
+    // @2abc5
+
+    // @2ab63
+    return
+    block_27185:
+    // @27185
+    ptr_504 = ptr_12 - 328
+    ptr_504_48 = var_7496
+    let var_7412 = 32
+    if (var_7412 >>u (var_7412 << var_7496 + u32[4 + var_13441 + 0x60000]) <s u32[8 + u32[var_13441 + 0x60000] + 0x60000] <u 0) goto block_2737c;
+
+    // @27251
+
+    // @2726a
+
     // @25f33
     if (!(ptr_504 - 584 >=u 0xFEFD0000)) {
         // @25f47
@@ -378,6 +482,7 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     // @2609c
     func_174(r1, r7, r12)
 
+    block_2737c:
     // @2737c
 
     // @27381
@@ -430,67 +535,17 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     r0 = 878
     goto block_3aa2;
     }
-        }
-        }
-
-        if (ptr_40->field_288 <u 0) {
-            // @2702e
-            goto block_27033;
-        } else {
-            // @26f3b
-            goto block_26f40;
-        }
-        }
-
-        // @27033
-    }
-
-    // @26dab
-
-    // @26db0
-
-    // @26c84
-    let var_7176 = u32[32 >>u (32 << (32 >>u (32 << (2 << ptr_40->field_72))) + ptr_40->field_40) + 0x60000]
-    ptr_40_720 = var_7176
-
-    if (var_7176 <u 0) {
-        // @27166
-        goto block_2716b;
-    } else {
-        // @26d12
-    }
-    // @27061
-    let var_7385 = 32 >>u (32 << (0xFFFFFFFE & u32[16 + (32 >>u (32 << 20 - ptr_40_720)) + 0x60000]))
-    ptr_502 = (32 >>u (32 << (32 >>u (32 << (1 << ptr_40->field_608))) + ptr_40_384)) + 0x60000
-    ptr_503 = ptr_40_720 + 0x60000
-
-    if (var_7385 == 0) {
-        // @27161
-        goto block_2716b;
-    } else {
-        // @2714e
-        let ptr_502_0 = ptr_503->field_0
-        r2 = ptr_502 + 1
-        r3 = ptr_503 + 1
-    }
-
-    while (var_7385 - 1 != 0) {
-        // @2714e
-        ptr_502_0 = ptr_503->field_0
-        r2 = ptr_502 + 1
-        r3 = ptr_503 + 1
-    }
-
-    // @27161
-    // @27166
-
-    block_2716b:
-    // @2716b
-
-    // @268be
-    r7 = ptr_40->field_120
+    // @25fa0
+    r7 = ptr_40->field_88
     return
     }
+    // @3ef7
+
+    // @3efc
+    ptr_17_288 = ptr_17_48
+    if (!(ptr_17_48 >=u 8 >=u 0)) {
+        // @3f4b
+        ptr_17_288 = 8
     }
     // @3f53
     let ptr_17_320 = 32 >>u (32 << (ptr_17_56 << ptr_17_288))
@@ -696,11 +751,17 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
     u32[16 + (32 >>u (32 << 4 - ptr_12->field_840)) + 0x60000] = ptr_12->field_480
     let var_538 = 32 >>u (32 << 16 + ptr_12->field_840)
     ptr_12_904 = var_538
+    let var_549 = 32 >>u (32 << ptr_12->field_80 + var_538)
+    ptr_12_936 = var_549
     let var_560 = 32 >>u (32 << ptr_12->field_80 - ptr_12->field_480)
-    ptr_23 = (32 >>u (32 << ptr_12->field_80 + var_538)) + 0x60000
+    ptr_23 = var_549 + 0x60000
 
     if (var_560 == 0) {
-        if ((ptr_12->field_328 ^ ptr_12_904) <u 0 <u 0) {
+        // @441d
+        let cond_33 = (ptr_12->field_328 ^ ptr_12_904) <u 0
+        ptr_12->field_1008 = cond_33
+
+        if (cond_33 <u 0) {
             // @4999
             goto block_499e;
         } else {
@@ -715,7 +776,11 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
         r2 = ptr_23 + 1
     }
 
-    if ((ptr_12->field_328 ^ ptr_12_904) <u 0 <u 0) {
+    // @441d
+    cond_33 = (ptr_12->field_328 ^ ptr_12_904) <u 0
+    ptr_12->field_1008 = cond_33
+
+    if (cond_33 <u 0) {
         // @4999
         goto block_499e;
     } else {
@@ -743,48 +808,6 @@ fn main(r1: u64, r7: u64, r8: u64, r9: u64, r10: u64, r11: u64, r12: u64) {
         // @1a4ae
         return
     }
-        }
-    } else {
-        // @29dc4
-        let ptr_601_0 = ptr_602->field_0
-        r2 = ptr_601 + 1
-        r3 = ptr_602 + 1
-    }
-
-    while (ptr_12_112 - 1 != 0) {
-        // @29dc4
-        ptr_601_0 = ptr_602->field_0
-        r2 = ptr_601 + 1
-        r3 = ptr_602 + 1
-    }
-
-    // @29dd7
-    ptr_603 = (32 >>u (32 << ptr_12_264 + ptr_12_112)) + 0x60000
-    ptr_604 = ptr_12_48 + 0x60000
-
-    if (ptr_12_176 == 0) {
-        // @29e38
-        goto block_29d6d;
-    } else {
-        // @29e25
-        ptr_603_0 = ptr_604->field_0
-        r2 = ptr_603 + 1
-        r3 = ptr_604 + 1
-    }
-
-    while (ptr_12_176 - 1 != 0) {
-        // @29e25
-        ptr_603_0 = ptr_604->field_0
-        r2 = ptr_603 + 1
-        r3 = ptr_604 + 1
-    }
-
-    // @29e38
-
-    block_29d6d:
-    // @29d6d
-    r7 = ptr_12->field_256
-    return
     block_3501:
     // @3501
     ptr_0 = ptr_12 - 640
